@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="hcKe55_Z4kWOKtsLySNGlw" Reference="gJs7Dhon-kq-nCQObhRIcA/9z1H-5lk_0S9Q3GRHU2h4Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="875, 574, 225, 63" ElementVisibilityArgument="Interactive" Guid="1e8ca19f-c81e-4285-bb75-8df4989e6556" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAOEAAAA/CAYAAAAWh68lAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJNSURBVHhe7dzBTStBEAZhp0tWZEIwJEAGID+JJ/O7x7jVXg+Hr6SSZnrGcNmS9rSn9/f3T5LP9/X19fPl5eXzdF4AeD5XEX58fJB8oiIkNyvCjZ5Op5uz6vw3V79ZzblfEW60CqOaVVb3qhn/viLcaBVNNau89x7/viLcaBXS6nX0vL5nX81Wfyv//2rOYxXhRi8f+iqAVUCrWe6rO/fcrfY8ThFutHrQq3BynfvVWXUn7+b5as/jFOFGqwe9Cqfar9aX++pO3s3z1Z7HKcKNVg/6b+HcmuW+unPP3WrP4xThRqsHvQrne533q/OcrdZ599acxypCcrMiJDcrQnKzIiQ3+yNCknv8H+F5QfK5/oiQ5B7Pr6X/Isx3VZLHexUhgB4ZVVcRAkMyqq4iBIZkVF1FCAzJqLqKEBiSUXUVITAko+oqQmBIRnXp29vb1SwVITAko7oM8Ns8EyHwQDKqDPC3EEUIDMmoMrzcpyIEhmRUVXDVTITAg8ioVrGt5iIEhmRUXUUIDMmouooQGJJRdRUhMCSj6ipCYEhG1VWEwJCMqqsIgSEZVVcRAkMyqq4iBIZkVF1FCAzJqLqKEBiSUXUVITAko+oqQmBIRtVVhMCQjKqrCIEhGVVXEQJDMqquIgSGZFRdRQgMyai6ihAYklGtPmOxmosQGJJRVR91qmYiBB5ERpWfOMx9KkJgSEaV4d0KUITAA8ioqhDzTITAA8moMsScpSIEhmRUXUUIDMmouooQGJJRdRUhMCSj6ipCYEhG1fVHhCT3eI7wC15qHN3vAvKRAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;wnd aaname='潄楮⁯潃瑮扡汩摩摡⁥楆捳污†‭敖獲濣›〱㔮ⵁ㠰ⴠ〠‴‭䍛湯畳瑬⁡⁥慌浡湥潴嵳֑㒎畻֑?' app='appcontroller.exe' cls='DisplayClientWindowClass' title='Domínio Contabilidade Fiscal  - Versão: 10.5A-08 - 04 - [Consult*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="1fcf4b67-eaab-4dc7-956b-6ec3a8d1c160" CvTextArea="966, 576, 43, 12" CvTextArgument="Histórico" CvType="Text" DesignTimeRectangle="966, 576, 43, 12" ElementType="Text" Guid="ce7e36df-609f-412c-8253-040a6850818f" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8eb8436e7d93e64ce3bfbfa44b267186.png" xmlns="">0NV2OGQm9TkaLzp5eilPS6w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

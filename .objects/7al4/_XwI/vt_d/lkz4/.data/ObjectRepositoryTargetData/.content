@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rdC7m2BfLEuz63H85P8Rng" Reference="gJs7Dhon-kq-nCQObhRIcA/lkz4AilWq0O8j53LPq9EBw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="696, 574, 42, 40" ElementVisibilityArgument="Interactive" Guid="ace8918d-8cdf-4dcc-9c6c-7081e5a68a5a" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACoAAAAoCAYAAACIC2hQAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACXSURBVFhH7ZABCsAgDAP7/9f6A4eDFRtWZJAyhRwU0kzHobXW+glj/RAkOjCLvx87DoKdnw0tiUwEdwTvhOypABTDHdlKdPXa24hmeybq420BKIZkcq/ZUwFfRHHm73f2VACKrnbsfhN9uvnVEOz9fGg3RqJsJMpGomwkykaibCTKRqJsJMpGomwkykaibCTKRqJsjhG9ACpmZpCV7A5CAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="37dc484a-7667-4129-a7a3-85bc4eae9f6e" CvTextArea="698, 556, 38, 12" CvTextArgument="Creditar" CvType="Text" DesignTimeRectangle="698, 556, 38, 12" ElementType="Text" Guid="d4013734-0a90-4898-9bcc-a91ef0e7b919" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="37dc484a-7667-4129-a7a3-85bc4eae9f6e" CvTextArea="758, 556, 64, 14" CvTextArgument="Classificação" CvType="Text" DesignTimeRectangle="758, 556, 64, 14" ElementType="Text" Guid="d85a011e-c66e-4e1d-992a-33aadc361b01" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="37dc484a-7667-4129-a7a3-85bc4eae9f6e" CvTextArea="568, 556, 50, 14" CvTextArgument="Descrição" CvType="Text" DesignTimeRectangle="568, 556, 50, 14" ElementType="Text" Guid="acdeb66a-6bea-4b4a-9544-b4eb5899a8a2" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6393be7b2ce5f7c584fcc490bf473868.png" xmlns="">0WxsbHKOCyk-NFZhPKl3sCQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

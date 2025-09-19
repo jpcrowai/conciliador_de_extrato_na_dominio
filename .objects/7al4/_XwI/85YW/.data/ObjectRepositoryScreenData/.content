@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="bMnItdXNQEaL_CIBNgKzYw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="1592, -8, 1456, 868" FilePath="C:\Program Files (x86)\GraphOn\AppController\appcontroller.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC0SURBVFhH7ZLBCcJAFERTlB1YjHe9W5BNeLIIwR4sITIBRR4My6xoXPgDD8KEzD6WTNvTZl6TicWvKYESaAp8Gu6RsQT4zpF8UwJjCfSEe2Qsgdv9Oh8vhwU9t3qFeyQS0AHPXs+tXuEeiQT2592rfz/I9Qr3SCTgrtr1CvdIJNAT7pGxBNxVu17hHokE3N/ueoV7JBJwf7vrFe6RSMBdtesV7pFIoCfcI/8v8G1KoARWF3gA0kA8jxpPPKMAAAAASUVORK5CYII=" Selector="&lt;wnd aaname='潄楮⁯潃瑮扡汩摩摡⁥楆捳污†‭敖獲濣›〱㔮ⵁ㠰ⴠ〠3' app='appcontroller.exe' cls='DisplayClientWindowClass' title='Domínio Contabilidade Fiscal  - Versão: 10.5A-08 - 03' /&gt;" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="999e6acf6c4b4d874278183333b99917.png" xmlns="">0m-r33KrXIUagx9pE24IeuQ</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

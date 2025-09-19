@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="PUWAK3azFE2EmOcvEvUIAw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="53, 594, 43, 40" ElementVisibilityArgument="Interactive" Guid="2767211e-bca9-41c3-9c1f-9f608f86f1e5" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACsAAAAoCAYAAABnyQNuAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACwSURBVFhH7Y5bCsMwDAR97N601/AN0q/C6uEGHKYksAP60DpZzZhzHk+ZcfyJ8Xpfn1xKUQ7vTC6l+B7sMn3LWcjD3yCdjOb6nb6HPCQgv2RXe8mlD6WTOdtLLn0oerjLbynbSiz2kodGkCzQyeW95KERpJM520sufSh6OGdFapWHv0GywNbkUopyeGdy6Z2xLIVlKSxLYVkKy1JYlsKyFJalsCyFZSksS2FZikfJfgAL1ZJfOq3pngAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="aa3aba00597b6b25e5f98075a7821730.png" xmlns="">0NAqIJc7g4UmYY133DRrgOw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

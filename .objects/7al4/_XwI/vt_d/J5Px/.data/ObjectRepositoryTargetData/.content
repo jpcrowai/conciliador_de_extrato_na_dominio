@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="N2rtw1MPMEWp7PHZ7N5Vfw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="aa54f640-3a8f-48f0-a8b5-c3805f383540" CvType="AnyWordGroup" DesignTimeRectangle="424, 595, 88, 12" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="fa628c07-1dab-4e41-9cee-b417e93b4d23" ScopeSelectorArgument="&lt;wnd aaname='潄楮⁯潃瑮扡汩摩摡⁥楆捳污†‭敖獲濣›〱㔮ⵁ㠰ⴠ〠3ǺǺ?' app='appcontroller.exe' cls='DisplayClientWindowClass' title='Domínio Contabilidade Fiscal  - Versão: 10.5A-08 - 03' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="None">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="aa54f640-3a8f-48f0-a8b5-c3805f383540" CvTextArea="401, 576, 38, 12" CvTextArgument="Creditar" CvType="Text" DesignTimeRectangle="401, 576, 38, 12" ElementType="Text" Guid="aed423cc-02d9-4950-8762-6e4f478de683" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8bf5f0795fb3f1e9cde6905399a56550.png" xmlns="">0lNlLGJ7v50-vAgKQD2qEXw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

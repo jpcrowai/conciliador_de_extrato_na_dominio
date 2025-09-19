@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="JhBQp3fXvEiv7efD-X8QnQ" Reference="gJs7Dhon-kq-nCQObhRIcA/GpYl2w59t0WXOqfaVl25Cw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="9fb1457a-f4ba-4312-9d35-f5a3073424f5" CvElementArea="1073, 825, 84, 29" CvTextArea="1100, 832, 28, 12" CvTextArgument="Novo" CvType="Button" DesignTimeRectangle="913, 825, 83, 29" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="69e0205d-f8b7-4f12-bb01-54aa58e6bb0b" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="b33565f7-6fc7-422e-966c-7d5a0f711754" CvElementArea="999, 825, 108, 29" CvTextArea="1007, 832, 92, 13" CvTextArgument="Noyo a partir deste" CvType="Button" DesignTimeRectangle="999, 825, 108, 29" ElementType="Button" Guid="34d65e5f-1c66-45a7-807f-74a65bee8832" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="b33565f7-6fc7-422e-966c-7d5a0f711754" CvElementArea="491, 780, 119, 21" CvType="InputBox" DesignTimeRectangle="491, 780, 119, 21" ElementType="InputBox" Guid="7a14a7a3-bc47-4017-b5f2-8d5fd02f1100" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="55b37100942c42e66c069d4111ae7424.png" xmlns="">09Fi_nFmygUWjOACgw3M0eQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

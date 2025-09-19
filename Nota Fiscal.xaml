@@ -1,0 +1,412 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Nota_Fiscal" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_banco" Type="InArgument(x:String)" />
+    <x:Property Name="in_codigo" Type="InArgument(x:String)" />
+    <x:Property Name="in_descricao" Type="InArgument(x:String)" />
+    <x:Property Name="in_valor" Type="InArgument(x:String)" />
+    <x:Property Name="in_data" Type="InArgument(x:String)" />
+    <x:Property Name="in_nf" Type="InArgument(x:String)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>Nota_Fiscal_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.CV</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>UiPath.Vision.OCR</x:String>
+      <x:String>UiPath.OCR.Contracts</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.CV.Activities</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.OCR.Activities</x:String>
+      <x:String>UiPath.OCR.Contracts.Activities</x:String>
+      <x:String>UiPath.CV.Activities.Interfaces</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.WorkflowEvents.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.CV</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Vision.Core</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Contracts</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.CV.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Nota_Fiscal" sap:VirtualizedContainerService.HintSize="1243,5272" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Domínio Contabilidade Fiscal  - Versão 10.5A-" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="518,5249" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="a5acf85b-9684-4d50-bb8e-78432d365797" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="484,4957" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <Delay Duration="00:00:01.5000000" sap:VirtualizedContainerService.HintSize="450,123" sap2010:WorkflowViewState.IdRef="Delay_1" />
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Movimentos(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,227" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a5acf85b-9684-4d50-bb8e-78432d365797" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="2f2bf758-bec0-4f92-be5c-27ee6b36cfa3" ContentHash="fzp9Fp0PPkSdMYsSTTsEDQ" CvTextArea="282, 53, 83, 15" CvTextArgument="Movimentos" CvType="Text" DesignTimeRectangle="282, 53, 83, 15" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="14fe6d7c-4e4c-448c-b510-ff5de59aef14" InformativeScreenshot="3b70c5fa504356a874af21e3a5402f2e.png" Reference="gJs7Dhon-kq-nCQObhRIcA/XOb2ux3TZkKSNDaNT9ZaiQ" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                      <uix:Target CVScreenId="2f2bf758-bec0-4f92-be5c-27ee6b36cfa3" CvTextArea="386, 52, 66, 15" CvTextArgument="Relatórios" CvType="Text" DesignTimeRectangle="386, 52, 66, 15" ElementType="Text" Guid="8f66ce77-e6db-4935-b884-e60c11d463b8" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                      <uix:Target CVScreenId="f67b20b5-8693-497b-97c6-ec86c8e01e1f" CvTextArea="201, 53, 61, 18" CvTextArgument="Arquivos" CvType="Text" DesignTimeRectangle="201, 53, 61, 18" ElementType="Text" Guid="cb38d163-d3f5-4884-80f0-300aa2c6b13b" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="Rótulo 'Rótulo 'Lançamentos''" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Target>
+                    <uix:TargetAnchorable CVScreenId="c1b1381e-63dd-4620-aad6-dad9a607a196" ContentHash="V0qqsFHyY0O73FvjK1Ag2w" CvTextArea="295, 81, 73, 14" CvTextArgument="Lançamentos" CvType="Text" DesignTimeRectangle="295, 81, 73, 14" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="78034e09-71aa-4198-a39f-f17696f761ea" InformativeScreenshot="73bb5a1280b5e9eb8150b82ad129272a.png" Reference="gJs7Dhon-kq-nCQObhRIcA/YE1-bMRMj0KStX363yLvjw" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                      <uix:TargetAnchorable.Anchors>
+                        <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                          <uix:Target CVScreenId="c1b1381e-63dd-4620-aad6-dad9a607a196" CvTextArea="295, 103, 130, 15" CvTextArgument="Consulta e Lançamentos" CvType="Text" DesignTimeRectangle="295, 103, 130, 15" ElementType="Text" Guid="fccec9cc-978f-444f-8f25-904401c311b2" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                        </scg:List>
+                      </uix:TargetAnchorable.Anchors>
+                    </uix:TargetAnchorable>
+                  </uix:VerifyExecutionOptions.Target>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Consulta e Lançamentos(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="450,227" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a5acf85b-9684-4d50-bb8e-78432d365797" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable CVScreenId="bb134b94-fd34-463f-bcfd-4fb85b097fb5" ContentHash="prb-zAGPx0WiqRDo1eczeg" CvTextArea="295, 123, 131, 15" CvTextArgument="Consulta e Lançamentos" CvType="Text" DesignTimeRectangle="295, 123, 131, 15" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="b03d33bc-4f93-44e2-b868-e965bc0728ed" InformativeScreenshot="cd044c6af4fdd227a08064cc05d4afb6.png" Reference="gJs7Dhon-kq-nCQObhRIcA/Q_KybReEgkeWB5e-IEhQFQ" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target CVScreenId="bb134b94-fd34-463f-bcfd-4fb85b097fb5" CvTextArea="295, 101, 73, 15" CvTextArgument="Lançamentos" CvType="Text" DesignTimeRectangle="295, 101, 73, 15" ElementType="Text" Guid="f67e0cbf-c707-4b07-a37b-37ef551fe61c" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+              <uix:NClick.VerifyOptions>
+                <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                  <uix:VerifyExecutionOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionOptions.Retry>
+                  <uix:VerifyExecutionOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionOptions.Timeout>
+                </uix:VerifyExecutionOptions>
+              </uix:NClick.VerifyOptions>
+            </uix:NClick>
+            <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="450,4318" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="x:Boolean" Name="creditar" />
+                <Variable x:TypeArguments="x:Boolean" Name="maximizar" />
+              </Sequence.Variables>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,255" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_10" InteractionMode="HardwareEvents" Shortcuts="[d(hk)][d(shift)][k(Tab)][u(shift)][u(hk)][d(hk)][d(shift)][k(Tab)][u(shift)][u(hk)][d(hk)][d(shift)][k(Tab)][u(shift)][u(hk)][d(hk)][d(shift)][k(Tab)][u(shift)][u(hk)][d(hk)][d(shift)][k(Tab)][u(shift)][u(hk)][d(hk)][d(shift)][k(Tab)][u(shift)][u(hk)][d(hk)][d(shift)][k(Tab)][u(shift)][u(hk)][d(hk)][d(shift)][k(tab)][u(shift)][u(hk)]" Version="V5">
+                <uix:NKeyboardShortcuts.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NKeyboardShortcuts.VerifyOptions>
+              </uix:NKeyboardShortcuts>
+              <ui:SetToClipboard DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="416,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_3" Text="01012020" />
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_11" InteractionMode="HardwareEvents" Shortcuts="[d(hk)][d(ctrl)]v[u(ctrl)][u(hk)][d(hk)][k(enter)][u(hk)]" Version="V5">
+                <uix:NKeyboardShortcuts.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NKeyboardShortcuts.VerifyOptions>
+              </uix:NKeyboardShortcuts>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Final'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,251" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="SameAsCard" ScopeIdentifier="a5acf85b-9684-4d50-bb8e-78432d365797" Text="31122025" Version="V5">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable CVScreenId="128cb0f5-fe89-42fa-aef1-705c47e33fbf" ContentHash="-z_5P-1Jl0izFgl5QUjPsg" CvElementArea="470, 278, 81, 22" CvType="InputBox" DesignTimeRectangle="470, 278, 81, 22" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="49646357-0ff8-48b6-bc87-a0f34ba353c9" InformativeScreenshot="d4fc63c62dd3b822e9b3737c58bdbd91.png" IsResponsive="True" Reference="gJs7Dhon-kq-nCQObhRIcA/rq7hdIumOUiUck70CayK2g" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target CVScreenId="128cb0f5-fe89-42fa-aef1-705c47e33fbf" CvTextArea="436, 282, 26, 12" CvTextArgument="Final:" CvType="Text" DesignTimeRectangle="436, 282, 26, 12" ElementType="Text" Guid="1acfa4a4-e854-4b7c-910f-3bf1c5ff59ed" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                  </uix:TargetAnchorable>
+                </uix:NTypeInto.Target>
+              </uix:NTypeInto>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Histórico'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,251" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="SameAsCard" ScopeIdentifier="a5acf85b-9684-4d50-bb8e-78432d365797" Text="[in_nf]" Version="V5">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable CVScreenId="128cb0f5-fe89-42fa-aef1-705c47e33fbf" ContentHash="amyE34t1-0WljaFQXHRf9g" CvElementArea="615, 303, 469, 21" CvType="InputBox" DesignTimeRectangle="615, 303, 469, 21" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="08c5f57c-d319-4b72-a8ef-cb46dbe86ba5" InformativeScreenshot="243ddedabdffa556cf08598efa15a562.png" IsResponsive="True" Reference="gJs7Dhon-kq-nCQObhRIcA/BF_kk6dJnUWhS11RrZrC8A" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target CVScreenId="128cb0f5-fe89-42fa-aef1-705c47e33fbf" CvTextArea="562, 307, 44, 12" CvTextArgument="Histórico:" CvType="Text" DesignTimeRectangle="562, 307, 44, 12" ElementType="Text" Guid="3fd76fc2-a6a7-43c4-b1db-5b820c506950" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                  </uix:TargetAnchorable>
+                </uix:NTypeInto.Target>
+              </uix:NTypeInto>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,227" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a5acf85b-9684-4d50-bb8e-78432d365797" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable CVScreenId="128cb0f5-fe89-42fa-aef1-705c47e33fbf" ContentHash="fg2i-VH2KkSCJLO0yCL3pw" CvElementArea="1089, 271, 109, 29" CvTextArea="1129, 278, 27, 12" CvTextArgument="Listar" CvType="Button" DesignTimeRectangle="1089, 271, 109, 29" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="31ca501d-24c5-4b20-a4a2-a6c7b49da22c" InformativeScreenshot="72d429e1516c978c7296f10313871f45.png" Reference="gJs7Dhon-kq-nCQObhRIcA/O3aNRnxISEmAr9eHV8VMmg" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NClick.Target>
+                <uix:NClick.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NClick.VerifyOptions>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button(3)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,227" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="a5acf85b-9684-4d50-bb8e-78432d365797" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable CVScreenId="60d67f9f-ec76-40d9-9672-79c4f8350efe" ContentHash="9Zto3j68dkizCLJpKqu4GA" CvElementArea="855, 720, 109, 30" CvTextArea="863, 728, 92, 14" CvTextArgument="Noyo a partir deste" CvType="Button" DesignTimeRectangle="855, 720, 109, 30" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="ec230671-5b60-4a84-b7a6-009960662d96" InformativeScreenshot="3b8927020c6f0eef4821d6fe37e4366b.png" Reference="gJs7Dhon-kq-nCQObhRIcA/ys3fT7JHoUumO_5arJRvVg" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NClick.Target>
+                <uix:NClick.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NClick.VerifyOptions>
+              </uix:NClick>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Data'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,251" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="a5acf85b-9684-4d50-bb8e-78432d365797" Text="[in_data]" Version="V5">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable CVScreenId="68e89798-a99b-48a6-94cf-a4fdc84acc6e" ContentHash="yTy5HDf5ckmiGBdjMwx1xw" CvElementArea="79, 545, 79, 23" CvType="InputBox" DesignTimeRectangle="78, 545, 82, 22" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="425ba30c-974e-4327-8086-06eeb4b38914" InformativeScreenshot="3eb53a26b60817e3e4a975501584b13f.png" IsResponsive="True" Reference="gJs7Dhon-kq-nCQObhRIcA/I4UkEiBzgkOCuwMx5VfmXw" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="3">
+                        <uix:Target CVScreenId="68e89798-a99b-48a6-94cf-a4fdc84acc6e" CvTextArea="49, 549, 27, 12" CvTextArgument="Data:" CvType="Text" DesignTimeRectangle="49, 549, 27, 12" ElementType="Text" Guid="aeca92c6-361b-410b-becc-613e43d01047" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                        <uix:Target CVScreenId="68e89798-a99b-48a6-94cf-a4fdc84acc6e" CvTextArea="49, 524, 25, 12" CvTextArgument="Lote:" CvType="Text" DesignTimeRectangle="49, 524, 25, 12" ElementType="Text" Guid="af96d63d-2cc8-476f-a7c9-621930d1c91c" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                        <uix:Target CVScreenId="68e89798-a99b-48a6-94cf-a4fdc84acc6e" CvTextArea="115, 576, 64, 14" CvTextArgument="Classificação" CvType="Text" DesignTimeRectangle="115, 576, 64, 14" ElementType="Text" Guid="0bb3c13e-d0f8-4a26-ab9f-1689a3d2b324" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                  </uix:TargetAnchorable>
+                </uix:NTypeInto.Target>
+              </uix:NTypeInto>
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenKeys="0.1" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_6" InteractionMode="HardwareEvents" Shortcuts="[d(hk)][k(Enter)][u(hk)][d(hk)][k(Enter)][u(hk)][d(hk)][k(Enter)][u(hk)][d(hk)][k(back)][u(hk)]" Version="V5">
+                <uix:NKeyboardShortcuts.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NKeyboardShortcuts.VerifyOptions>
+              </uix:NKeyboardShortcuts>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Debitar'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,251" sap2010:WorkflowViewState.IdRef="NTypeInto_10" InteractionMode="SameAsCard" ScopeIdentifier="a5acf85b-9684-4d50-bb8e-78432d365797" Text="[in_codigo]" Version="V5">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable ContentHash="wuelkXog_0eWpsA_RS0nKA" DesignTimeRectangle="49, 593, 47, 40" ElementVisibilityArgument="Interactive" Guid="d5389237-bd84-47c0-9d7b-527687f67220" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAC8AAAAoCAYAAABuIqMUAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABUSURBVFhH7c5BCQAwDMXQ2q2rSqyDjR2nIHxIIPdX3X1mJvJ6+N2N/MOnJZ5KPJV4KvFU4qnEU4mnEk8lnko8lXgq8VTiqcRTiacSTyWeSjxVNP4CFcK1TaMSmwoAAAAASUVORK5CYII=" InformativeScreenshot="8d78578310eece28c641b907ab4cf4e1.png" Reference="gJs7Dhon-kq-nCQObhRIcA/y9jNZ7wDwEiFrMf2mC6zmQ" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target CVScreenId="c63ca4a1-be9a-460d-8f9b-2e337aeb6ec2" CvTextArea="56, 576, 36, 12" CvTextArgument="Debitar" CvType="Text" DesignTimeRectangle="56, 576, 36, 12" ElementType="Text" Guid="870aafed-77b4-451d-979b-9f8f58b50855" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                  </uix:TargetAnchorable>
+                </uix:NTypeInto.Target>
+              </uix:NTypeInto>
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenKeys="0.1" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_7" InteractionMode="HardwareEvents" Shortcuts="[d(hk)][k(Enter)][u(hk)][d(hk)][k(back)][u(hk)]" Version="V5">
+                <uix:NKeyboardShortcuts.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NKeyboardShortcuts.VerifyOptions>
+              </uix:NKeyboardShortcuts>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="Type Into 'Creditar'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,251" sap2010:WorkflowViewState.IdRef="NTypeInto_9" InteractionMode="SameAsCard" ScopeIdentifier="a5acf85b-9684-4d50-bb8e-78432d365797" Text="[in_banco]" Version="V5">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable ContentHash="Px0g4bkqD0yWALDE_kNGwQ" DesignTimeRectangle="394, 595, 50, 44" ElementVisibilityArgument="Interactive" Guid="4890fa3a-a7c3-4162-9cef-4342f2982901" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADIAAAAsCAYAAAAn4+taAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABkSURBVGhD7dHBDQAhDMTA7b+KlJgO7hQe1GAiW1r4MiLd/c2q6tyvleS8PUIgCaElhJYQWkJoCaG1BjIJoSWElhBaQmgJoSWElhBaQmgJoSWElhBaQmgJobULMseG3R95fWsgP71DXpA9U0ULAAAAAElFTkSuQmCC" InformativeScreenshot="f6b722bf2da1232d19f57d985cf5414c.png" Reference="gJs7Dhon-kq-nCQObhRIcA/kEmtZ67UPEuRN9XOUDLd2g" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target CVScreenId="1d55f458-bada-4d1f-8bdd-e2ed18de0a69" CvTextArea="402, 576, 37, 12" CvTextArgument="Creditar" CvType="Text" DesignTimeRectangle="402, 576, 37, 12" ElementType="Text" Guid="0864d7ab-4166-4852-b200-f700b92d8403" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                  </uix:TargetAnchorable>
+                </uix:NTypeInto.Target>
+              </uix:NTypeInto>
+              <ui:SetToClipboard DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="416,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_2" Text="[in_valor]" />
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenKeys="0.1" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_8" InteractionMode="HardwareEvents" Shortcuts="[d(hk)][k(Enter)][u(hk)][d(hk)][k(Back)][u(hk)][d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5">
+                <uix:NKeyboardShortcuts.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NKeyboardShortcuts.VerifyOptions>
+              </uix:NKeyboardShortcuts>
+              <ui:SetToClipboard DisplayName="Set To Clipboard" sap:VirtualizedContainerService.HintSize="416,92" sap2010:WorkflowViewState.IdRef="SetToClipboard_1" Text="[in_descricao]" />
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenKeys="0.1" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_9" InteractionMode="HardwareEvents" Shortcuts="[d(hk)][k(Enter)][u(hk)][d(hk)][k(enter)][u(hk)]" Version="V5">
+                <uix:NKeyboardShortcuts.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NKeyboardShortcuts.VerifyOptions>
+              </uix:NKeyboardShortcuts>
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenShortcuts="0.05" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,255" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" InteractionMode="HardwareEvents" Shortcuts="[d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][d(ctrl)d(shift)][k(Left)][u(shift)u(ctrl)][u(hk)][d(hk)][k(Back)][u(hk)][d(hk)][d(ctrl)]v[u(ctrl)][u(hk)]" Version="V5">
+                <uix:NKeyboardShortcuts.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NKeyboardShortcuts.VerifyOptions>
+              </uix:NKeyboardShortcuts>
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DelayBetweenKeys="1" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,249" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_4" InteractionMode="HardwareEvents" Shortcuts="[d(hk)][k(Enter)][u(hk)][d(hk)][k(enter)][u(hk)]" Version="V5">
+                <uix:NKeyboardShortcuts.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NKeyboardShortcuts.VerifyOptions>
+              </uix:NKeyboardShortcuts>
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,242" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_5" InteractionMode="HardwareEvents" Shortcuts="[d(hk)][k(esc)][u(hk)]" Version="V5">
+                <uix:NKeyboardShortcuts.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NKeyboardShortcuts.VerifyOptions>
+              </uix:NKeyboardShortcuts>
+            </Sequence>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1616, 868" ContentHash="piWkukFSs06_sFXyT3rUWA" FilePath="C:\Program Files (x86)\GraphOn\AppController\appcontroller.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC0SURBVFhH7ZLBCcJAFERTlB1YjHe9W5BNeLIIwR4sITIBRR4My6xoXPgDD8KEzD6WTNvTZl6TicWvKYESaAp8Gu6RsQT4zpF8UwJjCfSEe2Qsgdv9Oh8vhwU9t3qFeyQS0AHPXs+tXuEeiQT2592rfz/I9Qr3SCTgrtr1CvdIJNAT7pGxBNxVu17hHokE3N/ueoV7JBJwf7vrFe6RSMBdtesV7pFIoCfcI/8v8G1KoARWF3gA0kA8jxpPPKMAAAAASUVORK5CYII=" InformativeScreenshot="e916afd5198c5028b00dc984b7bf9965.png" Reference="gJs7Dhon-kq-nCQObhRIcA/vt_ddVrPl0qX0NhJlAHHtA" Selector="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

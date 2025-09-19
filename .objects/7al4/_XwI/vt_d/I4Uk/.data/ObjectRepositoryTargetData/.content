@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yTy5HDf5ckmiGBdjMwx1xw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="68e89798-a99b-48a6-94cf-a4fdc84acc6e" CvElementArea="79, 545, 79, 23" CvType="InputBox" DesignTimeRectangle="78, 545, 82, 22" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="425ba30c-974e-4327-8086-06eeb4b38914" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="68e89798-a99b-48a6-94cf-a4fdc84acc6e" CvTextArea="49, 549, 27, 12" CvTextArgument="Data:" CvType="Text" DesignTimeRectangle="49, 549, 27, 12" ElementType="Text" Guid="aeca92c6-361b-410b-becc-613e43d01047" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="68e89798-a99b-48a6-94cf-a4fdc84acc6e" CvTextArea="49, 524, 25, 12" CvTextArgument="Lote:" CvType="Text" DesignTimeRectangle="49, 524, 25, 12" ElementType="Text" Guid="af96d63d-2cc8-476f-a7c9-621930d1c91c" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="68e89798-a99b-48a6-94cf-a4fdc84acc6e" CvTextArea="115, 576, 64, 14" CvTextArgument="Classificação" CvType="Text" DesignTimeRectangle="115, 576, 64, 14" ElementType="Text" Guid="0bb3c13e-d0f8-4a26-ab9f-1689a3d2b324" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="3eb53a26b60817e3e4a975501584b13f.png" xmlns="">0e1Jgq_soyEuvuOyypvvoRQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

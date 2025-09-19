@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Histórico(4)",
+  "Type": "Element",
+  "Id": "9z1H-5lk_0S9Q3GRHU2h4Q",
+  "Reference": "gJs7Dhon-kq-nCQObhRIcA/9z1H-5lk_0S9Q3GRHU2h4Q",
+  "ParentRef": "gJs7Dhon-kq-nCQObhRIcA/vt_ddVrPl0qX0NhJlAHHtA",
+  "Created": "2025-09-08T19:09:28.6946415Z",
+  "Updated": "2025-09-08T19:09:28.6946415Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

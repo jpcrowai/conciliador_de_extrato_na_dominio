@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="kNJMZEJk7kWsbrxxLMHuwg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="a4e92445-f1b6-47b0-9cae-37e77420bbe1" CvElementArea="1313, 207, 109, 29" CvTextArea="1353, 214, 27, 12" CvTextArgument="Listar" CvType="Button" DesignTimeRectangle="1313, 207, 109, 29" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="f1f45a40-debe-4b5c-bcbc-ab3309633743" ScopeSelectorArgument="&lt;wnd aaname='潄楮⁯潃瑮扡汩摩摡⁥楆捳污†‭敖獲濣›〱㔮ⵁ㠰ⴠ〠3' app='appcontroller.exe' cls='DisplayClientWindowClass' title='Domínio Contabilidade Fiscal  - Versão: 10.5A-08 - 03' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ea6c86e7dd840801f2bf4e69746376d6.png" xmlns="">0DXMcLa1U8UqafPi1mvCypg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

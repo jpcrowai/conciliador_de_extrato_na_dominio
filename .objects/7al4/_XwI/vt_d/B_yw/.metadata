@@ -1,0 +1,13 @@
+﻿{
+  "Name": "appcontroller.exe(4)",
+  "Type": "Element",
+  "Id": "B_yw9mammEK1ZRK8Z1SuQA",
+  "Reference": "gJs7Dhon-kq-nCQObhRIcA/B_yw9mammEK1ZRK8Z1SuQA",
+  "ParentRef": "gJs7Dhon-kq-nCQObhRIcA/vt_ddVrPl0qX0NhJlAHHtA",
+  "Created": "2025-09-02T17:54:18.2681149Z",
+  "Updated": "2025-09-02T17:54:18.2681149Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

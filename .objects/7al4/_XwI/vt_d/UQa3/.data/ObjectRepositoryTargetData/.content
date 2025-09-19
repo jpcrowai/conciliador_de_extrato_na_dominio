@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QgITqJyFaEuKUE7csZHIDQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="f51b575a-70ec-45ff-a4fc-2c01fc4358f9" CvElementArea="1079, 825, 108, 29" CvTextArea="1087, 832, 92, 14" CvTextArgument="Noyo a partir deste" CvType="Button" DesignTimeRectangle="1079, 825, 108, 29" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="cbb72459-09db-49e0-9fe2-cabeb04bd0b2" ScopeSelectorArgument="&lt;wnd aaname='潄楮⁯潃瑮扡汩摩摡⁥楆捳污†‭敖獲濣›〱㔮ⵁ㠰ⴠ〠3ǺǺ?' app='appcontroller.exe' cls='DisplayClientWindowClass' title='Domínio Contabilidade Fiscal  - Versão: 10.5A-08 - 03' /&gt;" SearchSteps="CV, SemanticSelector" SemanticSelectorArgument="Button labeled 'Noyo a partir deste' for creating a new entry based on the current selection" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f51b575a-70ec-45ff-a4fc-2c01fc4358f9" CvElementArea="993, 825, 83, 29" CvTextArea="1020, 832, 28, 12" CvTextArgument="Novo" CvType="Button" DesignTimeRectangle="993, 825, 83, 29" ElementType="Button" Guid="5f90a249-2405-439d-99ec-afa85d15a2ea" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="cb6ddbb9590014cc84713e2c77a7df28.png" xmlns="">0zyfc7pIGbEqY7d6BS-4f5w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

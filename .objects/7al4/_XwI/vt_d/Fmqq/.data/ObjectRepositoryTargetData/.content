@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ymDIhyMsUE6xPndXFGnvXg" Reference="gJs7Dhon-kq-nCQObhRIcA/Fmqq-Zj0R0S8_Y4grxRSKw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="875, 593, 207, 44" ElementVisibilityArgument="Interactive" Guid="ed49a1d3-8c0c-445d-aed2-f254342ef689" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAM8AAAAsCAYAAADCUexzAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACiSURBVHhe7dOxDYAwEATB778Kl+gOQBAQ441npLsOdtZal5mdb57be5vZ4b54ZuYC/hMPROKBSDwQiQci8UAkHojEA5F4IBIPROKBSDwQiQeiLx7gjHggEg9E4oFIPBCJByLxQCQeiMQDkXggEg9E4oFIPBCJByLxQCQeiMQDkXggEg9E4oFIPBCJByLxQCQeiMQDkXggEg9E4oHojcfMzncD2B176p7lnT0AAAAASUVORK5CYII=" ScopeSelectorArgument="&lt;wnd aaname='潄楮⁯潃瑮扡汩摩摡⁥楆捳污†‭敖獲濣›〱㔮ⵁ㠰ⴠ〠‴‭䍛湯畳瑬⁡⁥慌浡湥潴嵳֑㒎畻֑?' app='appcontroller.exe' cls='DisplayClientWindowClass' title='Domínio Contabilidade Fiscal  - Versão: 10.5A-08 - 04 - [Consult*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f1f12e50-e2e0-4457-b7cb-a768e09e3115" CvTextArea="966, 576, 43, 12" CvTextArgument="Histórico" CvType="Text" DesignTimeRectangle="966, 576, 43, 12" ElementType="Text" Guid="176a68de-ee86-46d5-8a39-904814080304" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="f1f12e50-e2e0-4457-b7cb-a768e09e3115" CvTextArea="868, 595, 8, 11" CvTextArgument="4" CvType="Text" DesignTimeRectangle="868, 595, 9, 12" ElementType="Text" Guid="c10d9da3-c214-44eb-aec3-b299e59af8b5" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="06c54905487c2d8a5f3162da80a4eee5.png" xmlns="">08CKNPFH3-E-ssKTEqzgKGg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

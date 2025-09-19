@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Consulta e Lançamentos(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Q_KybReEgkeWB5e-IEhQFQ",
+  "Reference": "gJs7Dhon-kq-nCQObhRIcA/Q_KybReEgkeWB5e-IEhQFQ",
+  "ParentRef": "gJs7Dhon-kq-nCQObhRIcA/vt_ddVrPl0qX0NhJlAHHtA",
+  "Created": "2025-09-02T17:17:26.6434886Z",
+  "Updated": "2025-09-02T17:17:26.6434886Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

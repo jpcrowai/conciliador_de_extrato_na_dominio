@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2h-IGcm86UubPG2f4hEbHg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="998f0880-a668-443d-812f-45f03c781da0" CvElementArea="1153, 825, 83, 29" CvTextArea="1172, 832, 44, 12" CvTextArgument="Cancelar" CvType="Button" DesignTimeRectangle="1153, 825, 83, 29" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="fe946504-f68a-4ab6-aab1-2a7b088ff1b0" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3af250674b5139c410be5ed5bfd6a6ac.png" xmlns="">0Av8T0YNDlkGiaUeP4HEaCQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

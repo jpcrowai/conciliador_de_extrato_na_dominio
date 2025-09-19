@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VCjibgEb40CRyz6OQjMOug" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="b023f6b0-32b0-4c0c-bffc-b8e27d00faaf" CvTextArea="282, 73, 83, 15" CvTextArgument="Movimentos" CvType="Text" DesignTimeRectangle="282, 73, 83, 15" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="86326d32-e07f-4724-9e75-0ce5b02a346c" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5481190e116d4e28c1026e4919c7e154.png" xmlns="">0DGAV9cScxE-aTpCOiElXfA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

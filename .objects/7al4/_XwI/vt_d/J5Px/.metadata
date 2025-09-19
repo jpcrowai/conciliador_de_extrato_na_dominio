@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Creditar",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "J5PxZr58Ak-f3f7h7d1kUg",
+  "Reference": "gJs7Dhon-kq-nCQObhRIcA/J5PxZr58Ak-f3f7h7d1kUg",
+  "ParentRef": "gJs7Dhon-kq-nCQObhRIcA/vt_ddVrPl0qX0NhJlAHHtA",
+  "Created": "2025-09-02T16:59:05.2140612Z",
+  "Updated": "2025-09-02T16:59:05.2140612Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

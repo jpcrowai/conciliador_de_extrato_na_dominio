@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="V0qqsFHyY0O73FvjK1Ag2w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="c1b1381e-63dd-4620-aad6-dad9a607a196" CvTextArea="295, 81, 73, 14" CvTextArgument="Lançamentos" CvType="Text" DesignTimeRectangle="295, 81, 73, 14" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="78034e09-71aa-4198-a39f-f17696f761ea" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="c1b1381e-63dd-4620-aad6-dad9a607a196" CvTextArea="295, 103, 130, 15" CvTextArgument="Consulta e Lançamentos" CvType="Text" DesignTimeRectangle="295, 103, 130, 15" ElementType="Text" Guid="fccec9cc-978f-444f-8f25-904401c311b2" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="73bb5a1280b5e9eb8150b82ad129272a.png" xmlns="">0gJpk9lwAPE-ioyShR6SbUg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

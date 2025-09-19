@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="piWkukFSs06_sFXyT3rUWA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1616, 868" FilePath="C:\Program Files (x86)\GraphOn\AppController\appcontroller.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC0SURBVFhH7ZLBCcJAFERTlB1YjHe9W5BNeLIIwR4sITIBRR4My6xoXPgDD8KEzD6WTNvTZl6TicWvKYESaAp8Gu6RsQT4zpF8UwJjCfSEe2Qsgdv9Oh8vhwU9t3qFeyQS0AHPXs+tXuEeiQT2592rfz/I9Qr3SCTgrtr1CvdIJNAT7pGxBNxVu17hHokE3N/ueoV7JBJwf7vrFe6RSMBdtesV7pFIoCfcI/8v8G1KoARWF3gA0kA8jxpPPKMAAAAASUVORK5CYII=" Selector="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" Version="V2">
+      <imageRef attrName="InformativeScreenshot" originalValue="e916afd5198c5028b00dc984b7bf9965.png" xmlns="">0PSpLddgvxUGvoUXlzl4Hgw</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

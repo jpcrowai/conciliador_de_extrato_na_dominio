@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Domínio Contabilidade Fiscal  - Versão 10.5A-(1)",
+  "Type": "Screen",
+  "Id": "85YWjgmouUyXlCrqqVweyA",
+  "Reference": "gJs7Dhon-kq-nCQObhRIcA/85YWjgmouUyXlCrqqVweyA",
+  "ParentRef": "gJs7Dhon-kq-nCQObhRIcA/_XwIJyCTpEyNgi_U2GlD6A",
+  "Created": "2025-09-02T17:05:45.6466995Z",
+  "Updated": "2025-09-02T17:05:45.6466995Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

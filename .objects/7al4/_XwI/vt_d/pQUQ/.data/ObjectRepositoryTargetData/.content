@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ocfQAGBYk0OKrOGOXNJJ9w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="876, 594, 209, 43" ElementVisibilityArgument="Interactive" Guid="c63d5e74-da5b-4b1e-81c5-8e31624ee9b7" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAANEAAAArCAYAAADmM22QAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAACeSURBVHhe7dOxDYAwAAPB7D9FRswGQaJDNJBv7yR7gx9rrW1m5xv3jbGB70QEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoLoFRHwj4ggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoJIRBCJCCIRQSQiiEQEkYggEhFEIoLoEdGcc5vZ+S4Nx5aU73Mb5wAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;wnd aaname='潄楮⁯潃瑮扡汩摩摡⁥楆捳污†‭敖獲濣›〱㔮ⵁ㠰ⴠ〠‴‭䍛湯畳瑬⁡⁥慌浡湥潴嵳֑㒎畻֑?' app='appcontroller.exe' cls='DisplayClientWindowClass' title='Domínio Contabilidade Fiscal  - Versão: 10.5A-08 - 04 - [Consult*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="69d08dd7-bb2d-46cc-8241-0a415002cd8d" CvTextArea="966, 576, 43, 12" CvTextArgument="Histórico" CvType="Text" DesignTimeRectangle="966, 576, 43, 12" ElementType="Text" Guid="5ea1864b-8170-4582-8b22-001e7055f92b" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="bd141023e94878b072b67357d83496a8.png" xmlns="">0n2Ph6YNFZECp4YiBYZGs8A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

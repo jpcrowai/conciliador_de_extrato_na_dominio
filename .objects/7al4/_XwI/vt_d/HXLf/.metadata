@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Histórico",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "HXLfX4p_Dk26yE0uFrGQRw",
+  "Reference": "gJs7Dhon-kq-nCQObhRIcA/HXLfX4p_Dk26yE0uFrGQRw",
+  "ParentRef": "gJs7Dhon-kq-nCQObhRIcA/vt_ddVrPl0qX0NhJlAHHtA",
+  "Created": "2025-09-02T17:03:27.1078499Z",
+  "Updated": "2025-09-02T17:03:27.1078499Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Debitar(1)",
+  "Type": "Element",
+  "Id": "y9jNZ7wDwEiFrMf2mC6zmQ",
+  "Reference": "gJs7Dhon-kq-nCQObhRIcA/y9jNZ7wDwEiFrMf2mC6zmQ",
+  "ParentRef": "gJs7Dhon-kq-nCQObhRIcA/vt_ddVrPl0qX0NhJlAHHtA",
+  "Created": "2025-09-04T18:12:59.4437268Z",
+  "Updated": "2025-09-04T18:12:59.4437268Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

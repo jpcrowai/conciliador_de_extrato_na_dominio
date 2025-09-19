@@ -1,0 +1,10 @@
+.local/ 
+.settings/ 
+.screenshots/ 
+.storage/ 
+.nuget/ 
+.idea/ 
+.vs/ 
+*.log 
+*.tmp 
+*.user 

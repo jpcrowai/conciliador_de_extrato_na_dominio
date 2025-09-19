@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9Zto3j68dkizCLJpKqu4GA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="60d67f9f-ec76-40d9-9672-79c4f8350efe" CvElementArea="855, 720, 109, 30" CvTextArea="863, 728, 92, 14" CvTextArgument="Noyo a partir deste" CvType="Button" DesignTimeRectangle="855, 720, 109, 30" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="ec230671-5b60-4a84-b7a6-009960662d96" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3b8927020c6f0eef4821d6fe37e4366b.png" xmlns="">0RMF43QbKR0-9twSITTU7mw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

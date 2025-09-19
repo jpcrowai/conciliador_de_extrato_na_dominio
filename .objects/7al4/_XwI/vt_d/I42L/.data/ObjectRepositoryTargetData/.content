@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="gtqZ63nHCk6Im4qZodBqNw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="731419e7-69f7-4481-84f7-31c08f842154" CvType="AnyWordGroup" DesignTimeRectangle="542, 595, 41, 12" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="f00120bf-25ae-43d4-8ec1-a85078a735dd" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="731419e7-69f7-4481-84f7-31c08f842154" CvTextArea="617, 576, 50, 14" CvTextArgument="Descrição" CvType="Text" DesignTimeRectangle="617, 576, 50, 14" ElementType="Text" Guid="156f7fd8-97f2-4901-95df-d2db130d4086" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="731419e7-69f7-4481-84f7-31c08f842154" CvTextArea="461, 576, 64, 14" CvTextArgument="Classificação" CvType="Text" DesignTimeRectangle="461, 576, 64, 14" ElementType="Text" Guid="8c514f20-9f50-4a8e-9d01-0233407d9558" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="731419e7-69f7-4481-84f7-31c08f842154" CvTextArea="772, 576, 27, 12" CvTextArgument="Valor" CvType="Text" DesignTimeRectangle="772, 576, 27, 12" ElementType="Text" Guid="15bc6be4-86fc-4a8e-91bf-501c68bd9049" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b1b80cf01257531155af7c24fe50b580.png" xmlns="">0PKDhizZANEq9IdyFzNyqSw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

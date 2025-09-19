@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="CwoNc__XMkWCcEU6y_nNcw" Reference="gJs7Dhon-kq-nCQObhRIcA/jh19JphaQ0Wo4GYW9hPiAw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="349, 574, 43, 38" ElementVisibilityArgument="Interactive" Guid="373f89ae-bd92-4bbe-aea0-dc127010490f" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAACsAAAAmCAYAAABdw2IeAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAB/SURBVFhH7dNRCoAgEEXR2f9q3YFCUOjTr+DhDNwD/bwKLmHRWutVruiFEPtHRGzXtutLt7xxat7PT1xQLlaPwLYvb1ykX3Y+s9823U9F459NhyxSx2pc+mNw+sGWfVmTI9aFWBdiXYh1IdaFWBdiXYh1IdaFWBdiXYh1KRU7ABVxCMER7725AAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="06da1a00-6538-4c8b-9e69-d529cf62959c" CvTextArea="353, 556, 36, 12" CvTextArgument="Debitar" CvType="Text" DesignTimeRectangle="353, 556, 36, 12" ElementType="Text" Guid="dd044dea-6e77-482c-a4f7-ec9ad539e63c" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0ca138cef231f3bf8466d3ad84590082.png" xmlns="">0zqC7r2b-_UqRVKrB6yrFVA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

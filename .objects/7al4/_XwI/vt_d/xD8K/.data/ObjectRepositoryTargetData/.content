@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VuPMFcjv_0ao6LN0FVrk5A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="669, 425, 120, 42" ElementVisibilityArgument="Interactive" Guid="28f00e9d-2cee-4d6a-a6ef-40231578d67c" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAHgAAAAqCAYAAAB4Ip8uAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAE/SURBVHhe7ZhBroMwDAVzXW7FTVtlEeQOThMKXeTpjeQf82xSidn9su/7y6Vbpf7Zts0lWodgo4kFi/MhuJRyKpJlldF7lSzPskrMeTdnhHMWd3szBU6CCTM+/yOrxLy3U8nE8PlutjKXBLeee3zO+PbuKOM8wt2WkTvZykgIjif7J7KVOQlmHYuJhF7/y7u9s/XZvXGP++ROtjInwT04u/JBOc9mvZM9yfay/TvZylwSzIozwjmrtzfqCWe8P+ZkNluZKcGjnPP4kTlrZPOZnnAWf5s5mc1W5hHBrY8flyeZnbeele1dzSq9e1Xwf7LEsWBxLFgcCxbHgsWxYHEsWBwLFseCxbFgcSxYHAsWx4LFsWBxLFgcCxbHgsWxYHEsWBwLFseCxbFgcSxYHAsWx4LFsWBxLFgcCxbHgsV5A/cadhOExGdcAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;wnd aaname='潄楮⁯潃瑮扡汩摩摡⁥楆捳污†‭敖獲濣›〱㔮ⵁ㠰ⴠ〠‴‭䍛湯畳瑬⁡⁥慌浡湥潴嵳֑㒎畻֑?' app='appcontroller.exe' cls='DisplayClientWindowClass' title='Domínio Contabilidade Fiscal  - Versão: 10.5A-08 - 04 - [Consult*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="05b8bbbf-8d0d-4bb0-ad4b-988b168eada1" CvElementArea="606, 424, 59, 21" CvType="InputBox" DesignTimeRectangle="606, 424, 59, 21" ElementType="InputBox" Guid="ea6a2704-430f-4e42-91ee-ee589ebfd373" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="065be6e5ac3922ae3ac65ae3e21bc21c.png" xmlns="">0qPUxJQxHSEabTvh5fPjaEQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

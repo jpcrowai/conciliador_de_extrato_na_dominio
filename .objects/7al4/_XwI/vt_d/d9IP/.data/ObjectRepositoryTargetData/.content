@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iiasMKTP90iR1JWc-FGWpw" Reference="gJs7Dhon-kq-nCQObhRIcA/d9IPgdP0S0q_-fcpj9zhUA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="fd41a816-75d7-4e90-b02d-669592ed6d7f" CvTextArea="811, 594, 18, 15" CvTextArgument="100" CvType="Text" DesignTimeRectangle="813, 595, 16, 13" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="84e4a9ae-dff5-4627-a79c-7a0937253651" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="fd41a816-75d7-4e90-b02d-669592ed6d7f" CvTextArea="772, 576, 27, 12" CvTextArgument="Valor" CvType="Text" DesignTimeRectangle="772, 576, 27, 12" ElementType="Text" Guid="6d522687-c40d-4691-89d2-4460c1748e04" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="e72b9998-1d01-4925-a941-3755179a0fcc" CvTextArea="828, 576, 23, 12" CvTextArgument="Cód." CvType="Text" DesignTimeRectangle="828, 576, 23, 12" ElementType="Text" Guid="ad6a3081-a2f1-4df8-9db7-3c91599d8876" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b8a5a093e3c9e08ce47b045f4a53a676.png" xmlns="">0I1B91-B5EESrHSKGmF1fUw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

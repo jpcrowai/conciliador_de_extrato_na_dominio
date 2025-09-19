@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mOOf-tfHjkmxoaoIfU83kg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="4eece639-f9ad-462f-867e-b64a06818930" CvElementArea="1242, 197, 34, 21" CvType="MaximizeButton" DesignTimeRectangle="1242, 198, 34, 21" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="deec1f2f-7c55-4072-9228-2824e75f0ca0" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="75eb9896-4815-42f3-9d3d-e6f732eda60d" CvElementArea="1208, 198, 34, 21" CvType="MinimizeButton" DesignTimeRectangle="1208, 198, 34, 21" ElementType="Button" Guid="2290634f-815b-485d-ac55-f7b5a8ef5fc1" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="75eb9896-4815-42f3-9d3d-e6f732eda60d" CvElementArea="1276, 198, 34, 20" CvType="CloseButton" DesignTimeRectangle="1276, 198, 34, 20" ElementType="Button" Guid="628348be-1218-423e-aadf-521e8c716e39" SearchSteps="CV" TargetType="ComputerVisionBased" />
+          <Target CVScreenId="75eb9896-4815-42f3-9d3d-e6f732eda60d" CvElementArea="1169, 271, 109, 29" CvTextArea="1209, 278, 27, 12" CvTextArgument="Listar" CvType="Button" DesignTimeRectangle="1169, 271, 109, 29" ElementType="Button" Guid="cce7ad2a-8264-453c-9d42-c9cf7baaa555" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="148ffa0d14b1322b1f474a50df6bb991.png" xmlns="">0Nl8R2_4huUSelnuPNaMwXQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

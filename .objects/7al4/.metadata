@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Domínio Contabilidade Fiscal  - Versão 10.5A-08 - 03",
+  "Type": "App",
+  "Id": "7al4v7uNpEq3WVhjSuPu5g",
+  "Reference": "gJs7Dhon-kq-nCQObhRIcA/7al4v7uNpEq3WVhjSuPu5g",
+  "Created": "2025-09-02T16:35:17.6604475Z",
+  "Updated": "2025-09-02T16:35:17.6604475Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.14.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

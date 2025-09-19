@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-z_5P-1Jl0izFgl5QUjPsg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="128cb0f5-fe89-42fa-aef1-705c47e33fbf" CvElementArea="470, 278, 81, 22" CvType="InputBox" DesignTimeRectangle="470, 278, 81, 22" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="49646357-0ff8-48b6-bc87-a0f34ba353c9" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="128cb0f5-fe89-42fa-aef1-705c47e33fbf" CvTextArea="436, 282, 26, 12" CvTextArgument="Final:" CvType="Text" DesignTimeRectangle="436, 282, 26, 12" ElementType="Text" Guid="1acfa4a4-e854-4b7c-910f-3bf1c5ff59ed" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d4fc63c62dd3b822e9b3737c58bdbd91.png" xmlns="">0LK4USpLE1EKU1NsWCXQ-kQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

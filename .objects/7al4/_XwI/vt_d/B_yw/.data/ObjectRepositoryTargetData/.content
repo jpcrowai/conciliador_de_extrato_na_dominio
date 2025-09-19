@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vMmYJOSICEWMzf79PGBQ-Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="805, 518, 50, 25" ElementVisibilityArgument="Interactive" Guid="79301e97-2d66-48ec-8d45-a6102f801785" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAADIAAAAZCAYAAABzVH1EAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC2SURBVFhH7ZJRCoQwEEPn/qftDVwQKjMxKbX+ZKUfD5w3sduwRmvt+AKB4l/ZRdzYRdzYRdw4i0RE4RZKju0duIoUKS6rvAO0yBPnwlSR/oyfHvsc1YyOZVVe+fKMgobSD6PDeTbDciqPMP+qCLKSUecj7JyyVwfghZRDnmbyjB73aj4dW6h5dMnVzBtfXF9kbqHBgfjOamaUR9935b0cdgFLzGBXhP0bM9gVWWUXcWMXceMzRX4LezouQ3YdkgAAAABJRU5ErkJggg==" ScopeSelectorArgument="&lt;wnd app='appcontroller.exe' cls='DisplayClientWindowClass' idx='*' /&gt;" SearchSteps="Image" TargetType="ImageBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="bb7e7a4197de35680a33f906e36cbead.png" xmlns="">0VndklAfSxUmtWnYghc-Jeg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Hover</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
